@@ -1,0 +1,11 @@
+{
+  "name": "claude-paper-agents",
+  "owner": { "name": "erezetzion" },
+  "plugins": [
+    {
+      "name": "paper-tools",
+      "source": "./plugins/paper-tools",
+      "description": "Agents that review and summarize scientific papers written in LaTeX or given as PDF."
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "name": "paper-tools",
+  "version": "0.1.0",
+  "description": "Agents that review and summarize scientific papers written in LaTeX or given as PDF."
+}
